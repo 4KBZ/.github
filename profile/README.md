@@ -8,7 +8,7 @@
 <p>
   <a href="https://4kbz.github.io" target="_blank" rel="noopener noreferrer"><strong>🌐 访问官网 4kbz.github.io ↗</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://4kbz.github.io/releases/4KBZ-v1.2.0.dmg" target="_blank" rel="noopener noreferrer"><strong>⬇️ 直链下载 macOS 版 (.dmg)</strong></a>
+  <a href="https://4kbz.github.io/releases/4KBZ-v1.2.1.dmg" target="_blank" rel="noopener noreferrer"><strong>⬇️ 直链下载 macOS 版 (.dmg)</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noopener noreferrer"><strong>📕 小红书 @4KBZ壁纸研究所 ↗</strong></a>
 </p>
