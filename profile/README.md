@@ -6,9 +6,9 @@
 <p>专注 macOS 原创 4K 超清随时间变幻动态壁纸与原生 SwiftUI 极简桌面客户端。</p>
 
 <p>
-  <a href="https://4kbz.github.io" target="_blank" rel="noopener noreferrer"><strong>🌐 访问官网 4kbz.github.io ↗</strong></a>
+  <a href="https://4kbz.com/" target="_blank" rel="noopener noreferrer"><strong>🌐 访问官网 4kbz.com ↗</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://4kbz.github.io/releases/4KBZ-v1.4.2.dmg" target="_blank" rel="noopener noreferrer"><strong>⬇️ 直链下载 macOS 版 v1.4.2 (.dmg)</strong></a>
+  <a href="https://4kbz.com/releases/4KBZ-v1.4.2.dmg" target="_blank" rel="noopener noreferrer"><strong>⬇️ 直链下载 macOS 版 v1.4.2 (.dmg)</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noopener noreferrer"><strong>📕 小红书 @4KBZ壁纸研究所 ↗</strong></a>
 </p>
@@ -30,7 +30,7 @@
 
 ### 📬 官网栏目与许愿新壁纸
 
-- **官方网站（中文）**：<a href="https://4kbz.github.io/" target="_blank" rel="noopener noreferrer">https://4kbz.github.io/ ↗</a>（English: <a href="https://4kbz.github.io/en/" target="_blank" rel="noopener noreferrer">https://4kbz.github.io/en/ ↗</a>）
-- **Mac 原生 `.heic` 动态壁纸指南**：<a href="https://4kbz.github.io/mac-dynamic-wallpaper.html" target="_blank" rel="noopener noreferrer">Mac 零耗电昼夜动态壁纸原理与方案对比 ↗</a>
-- **免费 4K 超清桌面壁纸图鉴**：<a href="https://4kbz.github.io/4k-mac-wallpapers.html" target="_blank" rel="noopener noreferrer">50 套原创 4K 风景与 Mac 壁纸全集 ↗</a>
+- **官方网站（中文）**：<a href="https://4kbz.com/" target="_blank" rel="noopener noreferrer">https://4kbz.com/ ↗</a>（English: <a href="https://4kbz.com/en/" target="_blank" rel="noopener noreferrer">https://4kbz.com/en/ ↗</a>）
+- **Mac 原生 `.heic` 动态壁纸指南**：<a href="https://4kbz.com/mac-dynamic-wallpaper.html" target="_blank" rel="noopener noreferrer">Mac 零耗电昼夜动态壁纸原理与方案对比 ↗</a>
+- **免费 4K 超清桌面壁纸图鉴**：<a href="https://4kbz.com/4k-mac-wallpapers.html" target="_blank" rel="noopener noreferrer">50 套原创 4K 风景与 Mac 壁纸全集 ↗</a>
 - **小红书**：<a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noopener noreferrer">@4KBZ壁纸研究所 ↗</a>（小红书号：`6472745886`）— 每周精选更新，欢迎评论区留言许愿你想看的风景主题。
