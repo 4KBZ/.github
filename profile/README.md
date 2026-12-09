@@ -28,7 +28,9 @@
 
 ---
 
-### 📬 关注与许愿新壁纸
+### 📬 官网栏目与许愿新壁纸
 
-- **官方网站**：<a href="https://4kbz.github.io" target="_blank" rel="noopener noreferrer">https://4kbz.github.io ↗</a>
+- **官方网站（中文）**：<a href="https://4kbz.github.io/" target="_blank" rel="noopener noreferrer">https://4kbz.github.io/ ↗</a>（English: <a href="https://4kbz.github.io/en/" target="_blank" rel="noopener noreferrer">https://4kbz.github.io/en/ ↗</a>）
+- **Mac 原生 `.heic` 动态壁纸指南**：<a href="https://4kbz.github.io/mac-dynamic-wallpaper.html" target="_blank" rel="noopener noreferrer">Mac 零耗电昼夜动态壁纸原理与方案对比 ↗</a>
+- **免费 4K 超清桌面壁纸图鉴**：<a href="https://4kbz.github.io/4k-mac-wallpapers.html" target="_blank" rel="noopener noreferrer">50 套原创 4K 风景与 Mac 壁纸全集 ↗</a>
 - **小红书**：<a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noopener noreferrer">@4KBZ壁纸研究所 ↗</a>（小红书号：`6472745886`）— 每周精选更新，欢迎评论区留言许愿你想看的风景主题。
