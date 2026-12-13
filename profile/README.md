@@ -1,20 +1,16 @@
 <div align="center">
 
-<h1>✦ 4KBZ · 壁纸研究所</h1>
+<h1>✦ 4KBZ</h1>
 
-<p><strong>Your Mac Desktop, Alive with Time. &nbsp;·&nbsp; 你的 Mac 桌面，从此有昼夜。</strong></p>
+<p><strong>Your Mac Desktop, Alive with Time.</strong></p>
 <p>Original 4K Solar-Dynamic &amp; Light/Dark Wallpapers for macOS · Native SwiftUI · Zero Background Battery Drain</p>
 
 <p>
-  <a href="https://4kbz.com/en/" target="_blank" rel="noopener noreferrer"><strong>🌐 Website (EN) ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://4kbz.com/" target="_blank" rel="noopener noreferrer"><strong>🌐 中文官网 ↗</strong></a>
+  <a href="https://4kbz.com/en/" target="_blank" rel="noopener noreferrer"><strong>🌐 Official Website ↗</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://4kbz.com/releases/4KBZ-v1.5.0.dmg" target="_blank" rel="noopener noreferrer"><strong>⬇️ Download for macOS v1.5.0 (.dmg)</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://x.com/4kbzapp" target="_blank" rel="noopener noreferrer"><strong>𝕏 @4kbzapp ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noopener noreferrer"><strong>📕 小红书 ↗</strong></a>
 </p>
 
 <p>
@@ -29,7 +25,7 @@
 
 ## English
 
-**4KBZ** is a free, pure-native SwiftUI wallpaper studio for macOS that brings true solar-trajectory `.heic` dynamic wallpapers and adaptive Light & Dark editions to your Mac desktop — without keeping a heavy video player running in the background.
+**4KBZ** is a free, pure-native SwiftUI wallpaper app for macOS that brings true solar-trajectory `.heic` dynamic wallpapers and adaptive Light & Dark editions to your Mac desktop — without keeping a heavy video player running in the background.
 
 ### ✨ Key Highlights (v1.5.0)
 
@@ -41,7 +37,7 @@
 
 ### 🔗 Official Links
 
-- **Official Website (English)**: <a href="https://4kbz.com/en/" target="_blank" rel="noopener noreferrer">https://4kbz.com/en/ ↗</a>
+- **Official Website**: <a href="https://4kbz.com/en/" target="_blank" rel="noopener noreferrer">https://4kbz.com/en/ ↗</a>
 - **Download macOS App (`v1.5.0`)**: <a href="https://4kbz.com/releases/4KBZ-v1.5.0.dmg" target="_blank" rel="noopener noreferrer">Direct `.dmg` Download ↗</a> &nbsp;·&nbsp; <a href="https://github.com/4KBZ/4kbz.github.io/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a>
 - **Updates & Wallpaper Requests**: <a href="https://x.com/4kbzapp" target="_blank" rel="noopener noreferrer">X (Twitter) @4kbzapp ↗</a>
 
@@ -49,7 +45,7 @@
 
 ## 简体中文
 
-**4KBZ 壁纸研究所** 专注 macOS 原创 4K 超清随时间变幻动态壁纸与纯原生 SwiftUI 极简桌面客户端。
+**4KBZ 壁纸研究所** — 你的 Mac 桌面，从此有昼夜。专注 macOS 原创 4K 超清随时间变幻动态壁纸与纯原生 SwiftUI 极简桌面客户端。
 
 ### ✨ 核心特色（v1.5.0）
 
@@ -61,7 +57,7 @@
 
 ### 📬 官网栏目与许愿新壁纸
 
-- **官方网站**：<a href="https://4kbz.com/" target="_blank" rel="noopener noreferrer">https://4kbz.com/（中文）↗</a> &nbsp;·&nbsp; <a href="https://4kbz.com/en/" target="_blank" rel="noopener noreferrer">https://4kbz.com/en/ (English) ↗</a>
+- **官方网站（中文）**：<a href="https://4kbz.com/" target="_blank" rel="noopener noreferrer">https://4kbz.com/ ↗</a>
 - **Mac 原生 `.heic` 动态壁纸指南**：<a href="https://4kbz.com/mac-dynamic-wallpaper.html" target="_blank" rel="noopener noreferrer">Mac 零耗电昼夜动态壁纸原理与方案对比 ↗</a>
 - **免费 4K 超清桌面壁纸图鉴**：<a href="https://4kbz.com/4k-mac-wallpapers.html" target="_blank" rel="noopener noreferrer">103 套原创 4K 动态与经典浅深壁纸全集 ↗</a>
-- **关注更新与许愿新壁纸**：<a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noopener noreferrer">小红书 @4KBZ壁纸研究所 ↗</a>（小红书号：`6472745886`） &nbsp;·&nbsp; <a href="https://x.com/4kbzapp" target="_blank" rel="noopener noreferrer">X @4kbzapp ↗</a>
+- **小红书**：<a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noopener noreferrer">@4KBZ壁纸研究所 ↗</a>（小红书号：`6472745886`）
