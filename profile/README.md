@@ -8,6 +8,8 @@
 <p>
   <a href="https://4kbz.com/en/" target="_blank" rel="noopener noreferrer"><strong>🌐 Official Website ↗</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://apps.apple.com/us/app/4kbz/id6840560862?mt=12" target="_blank" rel="noopener noreferrer"><strong> Mac App Store ↗</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://4kbz.com/releases/4KBZ-v1.6.1.dmg" target="_blank" rel="noopener noreferrer"><strong>⬇️ Download for macOS v1.6.1 (.dmg)</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://x.com/4kbzapp" target="_blank" rel="noopener noreferrer"><strong>𝕏 @4kbzapp ↗</strong></a>
@@ -38,7 +40,7 @@
 ### 🔗 Official Links
 
 - **Official Website**: <a href="https://4kbz.com/en/" target="_blank" rel="noopener noreferrer">https://4kbz.com/en/ ↗</a>
-- **Download macOS App (`v1.6.1`)**: <a href="https://4kbz.com/releases/4KBZ-v1.6.1.dmg" target="_blank" rel="noopener noreferrer">Direct `.dmg` Download ↗</a> &nbsp;·&nbsp; <a href="https://github.com/4KBZ/4kbz.github.io/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a>
+- **Download macOS App (`v1.6.1`)**: <a href="https://apps.apple.com/us/app/4kbz/id6840560862?mt=12" target="_blank" rel="noopener noreferrer">Mac App Store ↗</a> &nbsp;·&nbsp; <a href="https://4kbz.com/releases/4KBZ-v1.6.1.dmg" target="_blank" rel="noopener noreferrer">Direct `.dmg` Download ↗</a> &nbsp;·&nbsp; <a href="https://github.com/4KBZ/4kbz.github.io/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a>
 - **Updates & Wallpaper Requests**: <a href="https://x.com/4kbzapp" target="_blank" rel="noopener noreferrer">X (Twitter) @4kbzapp ↗</a>
 
 ---
@@ -57,6 +59,7 @@
 
 ### 📬 官网栏目与许愿新壁纸
 
+- **Mac App Store 官方下载**：<a href="https://apps.apple.com/cn/app/4kbz/id6840560862?mt=12" target="_blank" rel="noopener noreferrer">Mac App Store 搜索 4KBZ 免费下载 ↗</a>
 - **官方网站（中文）**：<a href="https://4kbz.com/" target="_blank" rel="noopener noreferrer">https://4kbz.com/ ↗</a>
 - **Mac 原生 `.heic` 动态壁纸指南**：<a href="https://4kbz.com/mac-dynamic-wallpaper.html" target="_blank" rel="noopener noreferrer">Mac 零耗电昼夜动态壁纸原理与方案对比 ↗</a>
 - **免费 4K 超清桌面壁纸图鉴**：<a href="https://4kbz.com/4k-mac-wallpapers.html" target="_blank" rel="noopener noreferrer">145 套原创 4K 动态与经典浅深壁纸全集 ↗</a>
