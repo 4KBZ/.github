@@ -10,7 +10,7 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://apps.apple.com/us/app/4kbz/id6840560862?mt=12" target="_blank" rel="noopener noreferrer"><strong> Mac App Store ↗</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://4kbz.com/releases/4KBZ-v1.6.2.dmg" target="_blank" rel="noopener noreferrer"><strong>⬇️ Download for macOS v1.6.2 (.dmg)</strong></a>
+  <a href="https://4kbz.com/releases/4KBZ-v1.6.3.dmg" target="_blank" rel="noopener noreferrer"><strong>⬇️ Download for macOS v1.6.3 (.dmg)</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://x.com/4kbzapp" target="_blank" rel="noopener noreferrer"><strong>𝕏 @4kbzapp ↗</strong></a>
 </p>
@@ -29,7 +29,7 @@
 
 **4KBZ** is a free, pure-native SwiftUI wallpaper app for macOS that brings true solar-trajectory `.heic` dynamic wallpapers and adaptive Light & Dark editions to your Mac desktop — without keeping a heavy video player running in the background.
 
-### ✨ Key Highlights (v1.6.2)
+### ✨ Key Highlights (v1.6.3)
 
 - **100% Native SwiftUI · Universal Binary**: Built natively for Apple Silicon & Intel Macs (macOS 13.0+), Apple-notarized & stapled, with one-click in-app updates via Sparkle 2.
 - **Zero-Battery `.heic` Solar & Appearance Engine**: Delivers genuine multi-frame macOS dynamic `.heic` wallpapers directly to the system wallpaper engine. Quit 4KBZ (`⌘Q`) anytime after applying — your desktop continues shifting from dawn to midnight with **0% background CPU or memory usage** (plus an optional App Clock Mode when Location Services are disabled).
@@ -40,7 +40,7 @@
 ### 🔗 Official Links
 
 - **Official Website**: <a href="https://4kbz.com/en/" target="_blank" rel="noopener noreferrer">https://4kbz.com/en/ ↗</a>
-- **Download macOS App (`v1.6.2`)**: <a href="https://apps.apple.com/us/app/4kbz/id6840560862?mt=12" target="_blank" rel="noopener noreferrer">Mac App Store ↗</a> &nbsp;·&nbsp; <a href="https://4kbz.com/releases/4KBZ-v1.6.2.dmg" target="_blank" rel="noopener noreferrer">Direct `.dmg` Download ↗</a> &nbsp;·&nbsp; <a href="https://github.com/4KBZ/4kbz.github.io/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a>
+- **Download macOS App (`v1.6.3`)**: <a href="https://apps.apple.com/us/app/4kbz/id6840560862?mt=12" target="_blank" rel="noopener noreferrer">Mac App Store ↗</a> &nbsp;·&nbsp; <a href="https://4kbz.com/releases/4KBZ-v1.6.3.dmg" target="_blank" rel="noopener noreferrer">Direct `.dmg` Download ↗</a> &nbsp;·&nbsp; <a href="https://github.com/4KBZ/4kbz.github.io/releases/latest" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a>
 - **Updates & Wallpaper Requests**: <a href="https://x.com/4kbzapp" target="_blank" rel="noopener noreferrer">X (Twitter) @4kbzapp ↗</a>
 
 ---
@@ -49,7 +49,7 @@
 
 **4KBZ 壁纸研究所** — 你的 Mac 桌面，从此有昼夜。专注 macOS 原创 4K 超清随时间变幻动态壁纸与纯原生 SwiftUI 极简桌面客户端。
 
-### ✨ 核心特色（v1.6.2）
+### ✨ 核心特色（v1.6.3）
 
 - **纯原生 SwiftUI · 通用二进制包**：同时支持 Apple Silicon 与 Intel Mac（macOS 13+），已通过 Apple 官方公证装订认证，内置 Sparkle 应用内一键更新。
 - **macOS 原生 `.heic` 太阳轨迹与浅深双态引擎**：支持随当地日升月落自然流转（设置完按 `⌘Q` 彻底退出 App 依然自动切换，零后台耗电），同时支持随系统浅色/深色外观自动切换的「经典浅深」系列及免定位本地时钟模式。
