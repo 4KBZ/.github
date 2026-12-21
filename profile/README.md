@@ -35,7 +35,7 @@
 - **Zero-Battery `.heic` Solar & Appearance Engine**: Delivers genuine multi-frame macOS dynamic `.heic` wallpapers directly to the system wallpaper engine. Quit 4KBZ (`⌘Q`) anytime after applying — your desktop continues shifting from dawn to midnight with **0% background CPU or memory usage** (plus an optional App Clock Mode when Location Services are disabled).
 - **7-Day Schedule & Smart Auto-Rotation**: Assign dedicated wallpapers for Monday through Sunday, or shuffle without repeats across All Wallpapers, Favorites, or Custom Albums from a lightweight menu-bar controller.
 - **Multi-Monitor & Local Import**: Configure independent dynamic wallpapers for each external display, and import your own JPG / PNG / WebP / dynamic `.heic` files into your library and rotation schedule.
-- **153 Original 4K Dynamic Sets · Free Cloud Sync**: **133** solar-trajectory 5-stage scenes (including the new **2026 Christmas 7-Set Collection**) + **20** adaptive Light & Dark (`Duo`) editions, eye-comfort color-graded and synced automatically over high-speed static CDN.
+- **154 Original 4K Dynamic Sets · Free Cloud Sync**: **134** solar-trajectory 5-stage scenes (including the new **2026 Christmas 7-Set Collection**) + **20** adaptive Light & Dark (`Duo`) editions, eye-comfort color-graded and synced automatically over high-speed static CDN.
 
 ### 🔗 Official Links
 
@@ -55,12 +55,12 @@
 - **macOS 原生 `.heic` 太阳轨迹与浅深双态引擎**：支持随当地日升月落自然流转（设置完按 `⌘Q` 彻底退出 App 依然自动切换，零后台耗电），同时支持随系统浅色/深色外观自动切换的「经典浅深」系列及免定位本地时钟模式。
 - **每周 7 天排班 & 智能自动轮换**：支持给周一～周日分别指定 7 张固定壁纸按表循环，也支持「随机全部 / 我的收藏 / 自定义相册」不重复洗牌轮播；菜单栏轻量待机按时切换，休眠唤醒自动补换。
 - **本地图片导入 & 外接多屏独立壁纸**：支持导入自己的 JPG / PNG / WebP / HEIC 及动态 `.heic` 加入壁纸库与排班；外接多显示器支持分别设置独立壁纸。
-- **云端持续免费上新**：当前已收录 **153 套** 原创 4K 超清动态壁纸（**133 套** 太阳轨迹昼夜系列，含全新 **2026 圣诞限定 7 景** + **20 套** 经典浅深自适应系列），高速静态 CDN 直连下载，客户端内自动同步。
+- **云端持续免费上新**：当前已收录 **154 套** 原创 4K 超清动态壁纸（**134 套** 太阳轨迹昼夜系列，含全新 **2026 圣诞限定 7 景** + **20 套** 经典浅深自适应系列），高速静态 CDN 直连下载，客户端内自动同步。
 
 ### 📬 官网栏目与许愿新壁纸
 
 - **Mac App Store 官方下载**：<a href="https://apps.apple.com/cn/app/4kbz/id6840560862?mt=12" target="_blank" rel="noopener noreferrer">Mac App Store 搜索 4KBZ 免费下载 ↗</a>
 - **官方网站（中文）**：<a href="https://4kbz.com/" target="_blank" rel="noopener noreferrer">https://4kbz.com/ ↗</a>
 - **Mac 原生 `.heic` 动态壁纸指南**：<a href="https://4kbz.com/mac-dynamic-wallpaper.html" target="_blank" rel="noopener noreferrer">Mac 零耗电昼夜动态壁纸原理与方案对比 ↗</a>
-- **免费 4K 超清桌面壁纸图鉴**：<a href="https://4kbz.com/4k-mac-wallpapers.html" target="_blank" rel="noopener noreferrer">153 套原创 4K 动态与经典浅深壁纸全集 ↗</a>
+- **免费 4K 超清桌面壁纸图鉴**：<a href="https://4kbz.com/4k-mac-wallpapers.html" target="_blank" rel="noopener noreferrer">154 套原创 4K 动态与经典浅深壁纸全集 ↗</a>
 - **小红书**：<a href="https://www.xiaohongshu.com/user/profile/64e3f408000000000100f834" target="_blank" rel="noopener noreferrer">@4KBZ壁纸研究所 ↗</a>（小红书号：`6472745886`）
